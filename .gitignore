@@ -1,0 +1,27 @@
+# Backend files
+backend/__pycache__/
+backend/*.pyc
+backend/.env
+backend/generated_docs/
+backend/venv/
+backend/env/
+
+# Frontend files
+frontend/node_modules/
+frontend/build/
+frontend/.env
+frontend/.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

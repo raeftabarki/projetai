@@ -1,0 +1,81 @@
+class AIDocGenerator:connects to Google Gemini AI using your API key
+class generate_documentation :takes your code, the language (French/English), the detail level, and the file type.
+It builds a smart prompt for Gemini, asking it to generate technical documentation in Markdown (and HTML).
+The result is returned to the frontend.
+
+communication with the backend is done via API calls (using axios).
+
+steps:
+    User uploads code (e.g., a Python file).
+    User chooses settings (language, detail).
+    User clicks “Generate Documentation”.
+    Frontend sends code and settings to backend.
+    Backend uses Gemini AI to generate documentation.
+    Frontend displays the result (Markdown/HTML).
+    User can download the documentation ou les tests générés.
+    History of all generations is available.
+    Gestion des Fichiers de Code :
+        - CRUD sur les fichiers de code uploadés : ajouter, renommer, supprimer, lister.
+        - L’utilisateur peut voir tous ses fichiers, relancer la génération de documentation ou de tests sur un fichier existant.
+
+
+why use gemini:
+=>Gemini AI for automatic, high-quality documentation and test generation. Supports multiple programming languages.
+
+************************
+
+Architecture globale:
+Architecture Globale de l’Application “Code to Doc Generator”
+1. Frontend (React + Tailwind CSS)
+Pages principales :
+Accueil (upload de code, génération de documentation/tests)
+Historique des générations
+Gestion des fichiers de code (CRUD)
+Paramètres (langue, niveau de détail)
+Composants clés :
+Upload de fichiers
+Prévisualisation Markdown/HTML
+Boutons “Générer Documentation” et “Générer des tests”
+Liste des fichiers de code (CRUD)
+Historique des générations
+Communication :
+Utilise axios pour appeler les API du backend (upload, génération, CRUD, historique).
+
+2. Backend (Python + FastAPI)
+Modules principaux :
+ai_generator.py : Génération de documentation et de tests via Gemini AI
+crud_code_files.py : Gestion CRUD des fichiers de code uploadés
+history_manager.py : Gestion de l’historique des générations
+Endpoints API :
+/api/generate : Générer la documentation
+/api/generate-tests : Générer des tests unitaires
+/api/code-files : CRUD sur les fichiers de code
+/api/history : Récupérer l’historique
+Stockage :
+Fichiers de code et documentation générée stockés localement (dans des dossiers dédiés)
+Historique sauvegardé (JSON ou fichiers)
+
+3. Flux de données
+L’utilisateur upload un fichier de code via le frontend.
+Le frontend envoie le fichier et les paramètres à l’API backend.
+Le backend traite la demande :
+Stocke le fichier
+Appelle Gemini AI pour générer la documentation ou les tests
+Sauvegarde la documentation générée
+Met à jour l’historique
+Le frontend affiche la documentation, les tests, l’historique, et permet de gérer les fichiers.
+
+4. Originalité et Valeur ajoutée
+Génération IA (Gemini) pour la documentation et les tests
+CRUD complet sur les fichiers de code
+Historique détaillé des générations
+Multi-langue, multi-format, interface moderne
+Résumé schématique :
+
+[Utilisateur]
+     │
+     ▼
+[Frontend React]  ←→  [Backend FastAPI]  ←→  [Gemini AI]
+     │                      │
+     ▼                      ▼
+[Stockage local]      [Historique, Fichiers, Docs]

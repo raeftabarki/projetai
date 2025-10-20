@@ -1,0 +1,87 @@
+Prompt Structure
+Tu es un expert en documentation technique. Analyse le code {programming_language} suivant et génère une documentation technique complète {lang_instruction}.
+{detail_instruction}
+
+Structure de la documentation demandée:
+1. Titre et Description: Nom et objectif du code
+2. Vue d'ensemble: Résumé de ce que fait le code
+3. Architecture/Structure: Organisation du code (classes, fonctions, modules)
+4. Détails des fonctions/méthodes: Pour chaque fonction importante:
+   - Description
+   - Paramètres (nom, type, description)
+   - Valeur de retour
+   - Exceptions possibles
+5. Exemples d'utilisation: Code exemples concrets
+6. Dépendances: Bibliothèques et imports utilisés
+7. Notes techniques: Patterns utilisés, bonnes pratiques, points d'attention
+
+Format: Markdown professionnel avec emojis appropriés pour la lisibilité.
+
+CODE À DOCUMENTER:
+```{programming_language.lower()}
+{code}
+
+
+*********************
+
+Voici les principaux prompts (demandes) que tu as utilisés dans ce chat pour construire ce projet :
+
+1. Spécification initiale du projet
+developpe moi Une application qui transforme automatiquement du code source en documentation technique bien structurée en utilisant l'IA.
+Frontend: React + Tailwind CSS
+Backend: Python (script séparé ou intégré)
+IA: Hugging Face API (gratuit) ou Google Gemini API (GRATUIT)
+Stockage: Fichiers locaux uniquement
+Workflow:
+
+Sélection → Choisir un fichier code (.py, .js, .java)
+Génération → Cliquer "Générer Documentation"
+Visualisation → Prévisualiser le résultat Markdown
+Export → Sauvegarder en .md ou .html
+Données Gérées
+Fichiers code source (lecture seule)
+Documentation générée (fichiers .md/.html)
+Paramètres utilisateur (langage préféré, modèle IA)
+
+2. Demande de conseils pour maximiser la note
+donne moi je peux ajouter quoi ou faire quoi pour avoir une bonne note (btw this is: Description du projet
+● Développement d’une application logicielle intégrant un module d’Intelligence Artificielle appliquée au Génie Logiciel)
+
+3. Demande d’intégration de suggestions pour la note
+oui fait ces suggestions pour maximiser ma note
+
+4. Demande d’ajout de fonctionnalités avancées
+do i need to add another features to my app? bc its only have Code to Doc Generator ,(like other crud, features etc..)
+
+5. Demande de développement de deux fonctionnalités
+ok developpe moi ces 2 :
+Historique des générations
+Permets à l’utilisateur de voir l’historique des fichiers traités et de re-télécharger les docs générées.
+et Génération automatique de tests unitaires via IA
+Ajoute un bouton “Générer des tests” qui utilise l’IA pour créer des tests unitaires à partir du code uploadé.
+
+6. Demande d’intégration complète (backend + frontend)
+oui dinne integration complete
+
+7. Demande d’intégration côté React
+oui
+
+8. Demande de correction d’erreurs et d’améliorations
+la partie de :Langue de la documentation dans setting la language english ne marche pas , il genere toujours en francais
+
+9. Demande d’ajout d’un CRUD lié aux fichiers de code
+je veux ajouter un crud (en plus du module ai qui est code to doc generator ) j'ajoute quoi?
+can i do something related to this cod to doc generator
+i want to do this :Gestion des Fichiers de Code
+CRUD sur les fichiers de code uploadés : ajouter, renommer, supprimer, lister.
+L’utilisateur peut voir tous ses fichiers, relancer la génération de documentation ou de tests sur un fichier existant. do it
+do for back and front too
+10. Demande d’explication simple du projet
+the teacher asked me eto explain this project , so explain to me easy (like the important code parts in back and front)
+
+Remarque :
+Ces prompts sont ceux que tu as écrits pour guider la conception, l’architecture, les fonctionnalités et les corrections du projet.
+Si tu veux les prompts exacts envoyés à l’IA Gemini pour la génération de documentation ou de tests, regarde la réponse précédente.
+
+
+***************
