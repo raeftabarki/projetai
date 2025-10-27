@@ -248,3 +248,5 @@ npm install
 - [ ] Support des fichiers de grande taille
 - [ ] Génération de diagrammes UML
 - [ ] Intégration GitHub Actions
+#   p r o j e t a i 2  
+ 
